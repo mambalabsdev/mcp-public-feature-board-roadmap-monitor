@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Public Feature Board and Roadmap Monitor actor on Apify. Give it a company domain. Each run finds the company's public feature board and returns the requests its customers vote on most.
 
+![Public Feature Board and Roadmap Monitor output sample](docs/screenshots/public-feature-board-roadmap-monitor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
