@@ -16,7 +16,7 @@ const ACTOR_REQUIRED = [];
 // Every input the live actor exposes to a buyer must be exposed by the tool.
 // Hidden schema fields are excluded by rule: source_tag is the landing page
 // attribution tag the actor sets for itself, not something a caller supplies.
-const ACTOR_INPUTS = ["board_urls", "company_domain", "company_name", "domains", "integration_requests_only", "max_boards", "max_charge_usd", "max_requests", "min_vote_increase", "only_new", "probe_platform_slugs", "proxy_mode", "state_key"];
+const ACTOR_INPUTS = ["board_urls", "company_domain", "company_name", "domains", "integration_requests_only", "max_boards", "max_charge_usd", "max_requests", "min_vote_increase", "only_new", "probe_platform_slugs", "proxy_mode", "state_key", "watch_terms"];
 
 // Speak MCP over stdio to the built server and return the tools/list result.
 // No APIFY_TOKEN is set, on purpose: a client must see capabilities before it

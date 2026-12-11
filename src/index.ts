@@ -219,6 +219,7 @@ server.registerTool(
       max_requests: z.string().optional().describe("Request rows returned per company, most votes first, up to 100. 0 returns only the board row. Default 20."),
       max_boards: z.string().optional().describe("Boards or forums read per company, largest first, up to 5. Canny shows its top 10 and newest 10 requests on each board page. Default 2."),
       integration_requests_only: z.string().optional().describe("true to return only requests that ask for an integration. The board row still counts every request read. Default false."),
+      watch_terms: z.array(z.string()).optional().describe("Words to flag in request titles and categories, for example a competitor name or SSO. Each request row lists the terms it names in matched_terms; the board row counts them in matched_term_count. Whole words, any case, up to 50. Nothing is filtered out."),
       probe_platform_slugs: z.string().optional().describe("true (default) checks <name>.canny.io, <name>.featurebase.app, <name>.frill.co, and <name>.uservoice.com when the site links no board. A board found this way is used only when it links back to the company domain."),
       only_new: z.string().optional().describe("true to return only requests that are new, changed status, or gained at least Min vote increase votes since the last run with the same state key. The board row is returned on every run. Default false."),
       min_vote_increase: z.string().optional().describe("With only new on: the vote gain that makes a request count as changed. Default 5."),

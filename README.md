@@ -90,6 +90,7 @@ Every buyer facing input of the actor, unchanged. Omitted inputs take the actor'
 | `max_requests` | string | Request rows returned per company, most votes first, up to 100. 0 returns only the board row. Default 20 |
 | `max_boards` | string | Boards or forums read per company, largest first, up to 5. Canny shows its top 10 and newest 10 requests on each board page. Default 2 |
 | `integration_requests_only` | string | true to return only requests that ask for an integration. The board row still counts every request read. Default false |
+| `watch_terms` | array | Words to flag in request titles and categories, for example a competitor name or SSO. Request rows list the terms they name in `matched_terms`; the board row counts them in `matched_term_count`. Up to 50 |
 | `probe_platform_slugs` | string | true (default) checks <name>.canny.io, <name>.featurebase.app, <name>.frill.co, and <name>.uservoice.com when the site links no board. A board found this way is used only when it links back to the company domain |
 | `only_new` | string | true to return only requests that are new, changed status, or gained at least Min vote increase votes since the last run with the same state key. The board row is returned on every run. Default false |
 | `min_vote_increase` | string | With only new on: the vote gain that makes a request count as changed. Default 5 |
